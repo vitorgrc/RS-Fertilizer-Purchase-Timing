@@ -1,4 +1,4 @@
-# When the Crop Fails, the Fertilizer Is Already Bought: Input Timing and Price Risk in Rio Grande do Sul
+# Soybean Input Purchasing in Rio Grande do Sul: Strategies Based on Past Yield Losses
 
 A public-data study for **fertilizer buyers** in Rio Grande do Sul (Brazil). It crosses three things that are usually analysed separately: **when** fertilizer arrives in the state, **how much** it cost, and **how often** the soybean crop it supplies falls short of expectations. The result is a one-page Power BI dashboard with slicers by fertilizer type, crop season and region.
 
