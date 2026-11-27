@@ -1,0 +1,13 @@
+mes,pct_volume_importado,indice_preco_mes,fase_soja_rs,quebra_ja_visivel
+1,4.0,94.7,Desenvolvimento / enchimento de grãos,True
+2,4.0,96.8,Desenvolvimento / enchimento de grãos,True
+3,5.4,94.5,Colheita,True
+4,6.3,100.8,Colheita,True
+5,8.9,100.9,Colheita,False
+6,8.7,103.7,Entressafra,False
+7,11.3,100.5,Entressafra,False
+8,10.9,102.3,Entressafra,False
+9,10.7,100.3,Entressafra,False
+10,11.5,98.5,Plantio,False
+11,10.4,101.6,Plantio,False
+12,7.9,97.4,Plantio / desenvolvimento,False
