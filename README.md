@@ -58,7 +58,6 @@ One page, in Portuguese (the audience is Brazilian buyers), dark-green theme wit
 | **Price × next crop** | Two aligned charts: price on arrival (Jul–Nov) and the deviation of the crop that fertilizer supplied |
 | **Price seasonality matrix** | When each fertilizer type usually arrives cheaper or more expensive |
 
-DAX measures, relationships and slicer interactions: [`docs/power_bi_measures.md`](docs/power_bi_measures.md). Theme and background: [`dashboard/`](dashboard/).
 
 ## A reading example: the 2021/22 season
 
@@ -84,7 +83,7 @@ Fertilizer that arrived in July–November 2021 cost 89% more in dollars than a 
 │   └── analysis/          supporting tables (full monthly import series with price flags, ENSO x price)
 ├── dashboard/             Power BI file, theme and page background
 ├── docs/                  methodology, data dictionary, DAX measures
-└── images/                dashboard screenshot
+
 ```
 
 ## How to reproduce
