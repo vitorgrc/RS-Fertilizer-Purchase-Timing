@@ -6,7 +6,7 @@ This project extends [RS-Crop-Yield-Risk](https://github.com/vitorgrc/RS-Crop-Yi
 
 > **Main finding:** the purchase decision is made before the risk is visible. About **64% of the fertilizer arrives between June and November**, while soybean losses only show up in January–March, and **1 in 4 seasons loses more than 20%** of expected yield. Climate indices give little warning at purchase time, so the useful levers are *when* to buy each product and *how many bags of soybean* a tonne of fertilizer costs, not the price in dollars alone.
 
-![dashboard](dashboard.images.png)
+![dashboard](dashboard/images.png)
 
 ## Key results
 
